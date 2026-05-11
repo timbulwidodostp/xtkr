@@ -1,6 +1,8 @@
 # xtkr
 The Keane &amp; Runkle Estimator for Dynamic Panel Estimation Use xtkr With STATA 19
 
+https://www.youtube.com/watch?v=VICGaE4e1-I
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
